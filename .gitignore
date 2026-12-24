@@ -1,0 +1,17 @@
+# generated
+__pycache__/
+
+# Kodak's copyrighted files (app, its decompile, its fonts and artwork)
+application-*.apk
+jadx-out/
+fonts/KodachromeNeueLabel.otf
+templates_orig/*.jpg
+
+# private
+captures/**/btsnoop*.log
+captures/*/decoded/
+captures/*/cmds*.txt
+captures/*/att.*
+captures/*/*.pkl
+captures/*/appimgs/
+captures/2026-12-23-cli-logs/
